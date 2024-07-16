@@ -19,9 +19,11 @@
    4. `PUBLIC_PATH=/launchables/cis-slider/vX.Y.Z npm run build`
       * It is probably not necessary to set the PUBLIC_PATH here because the JS that we would inject should have everything, but lets make sure vX.Y.Z is set, because that will be the base path.
    5. `cd dist`
-   6. `zip -r ../v1.0.0.zip .`
+   6. `zip -r ../vX.Y.Z.zip .`
    7. `cd ..`
 5. Upload the built zip to netstorage. This assumes you have the ability to access netstorage and know what cp codes and such are.
-   1. 
-
+   1. `scp vX.Y.Z.zip ${NS_HOSTNAME}:/${CP_CODE}/cis-slider/vX.Y.Z.zip`
+   2. `ssh static.cancer.gov cms`
+   3. `az2z /${CP_CODE}/cis-slider/vX.Y.Z.zip`
+6. 
    
