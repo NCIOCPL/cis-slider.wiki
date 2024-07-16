@@ -25,5 +25,7 @@
    1. `scp vX.Y.Z.zip ${NS_HOSTNAME}:/${CP_CODE}/cis-slider/vX.Y.Z.zip`
    2. `ssh static.cancer.gov cms`
    3. `az2z /${CP_CODE}/cis-slider/vX.Y.Z.zip`
-6. 
+6. View https://static.cancer.gov/launchables/cis-slider/vX.Y.Z/index.html to test the production build.
+7. View page source and copy out the URL of the cis JS. The path should be something like `/launchables/cis-slider/vX.Y.Z/assets/cis-slider-${fingerprint}.js`
+8. Update the Adobe Launch rule for injecting the slider with that url (including `https://static.cancer.gov`)
    
