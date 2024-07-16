@@ -3,8 +3,25 @@
    1. `git checkout develop`
    2. `git pull` -- make sure your local develop is up to date with the origin.
    3. `git checkout -b release/vX.Y.Z` -- where X.Y.Z is the semantic version number of your release.
+   3. `nvm use`
    3. `npm ci`
    4. `npm version --git-tag-version=false X.Y.Z` -- note there is no `v` in the version number
    5. `git commit -am "Bumping package for vX.Y.Z"`
    6. `git push`
-2. ...
+2. Some sort of test here...
+3. Merge to main.
+   1. ...
+4. Build the release zip to upload to netstorage.
+   1. Make a fresh clone of the repo to a temporary location and change into that directory.
+   2. `git checkout main`
+   3. `nvm use`
+   3. `npm ci`
+   4. `PUBLIC_PATH=/launchables/cis-slider/vX.Y.Z npm run build`
+      * It is probably not necessary to set the PUBLIC_PATH here because the JS that we would inject should have everything, but lets make sure vX.Y.Z is set, because that will be the base path.
+   5. `cd dist`
+   6. `zip -r ../v1.0.0.zip .`
+   7. `cd ..`
+5. Upload the built zip to netstorage. This assumes you have the ability to access netstorage and know what cp codes and such are.
+   1. 
+
+   
