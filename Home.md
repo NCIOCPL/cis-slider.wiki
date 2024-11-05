@@ -26,7 +26,7 @@
    7. `cd ..`
 5. Upload the built zip to netstorage. This assumes you have the ability to access netstorage and know what cp codes and such are.
    1. `scp vX.Y.Z.zip ${NS_HOSTNAME}:/${CP_CODE}/cis-slider/vX.Y.Z.zip`
-   2. `ssh static.cancer.gov cms`
+   2. `ssh ${NS_HOSTNAME} cms`
    3. `az2z /${CP_CODE}/cis-slider/vX.Y.Z.zip`
 6. View https://static.cancer.gov/launchables/cis-slider/vX.Y.Z/index.html to test the production build.
 7. View page source and copy out the URL of the cis JS. The path should be something like `/launchables/cis-slider/vX.Y.Z/assets/cis-slider-${fingerprint}.js`
