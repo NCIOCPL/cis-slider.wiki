@@ -1,7 +1,8 @@
 ## Releasing this
 1. Create a release branch
-   1. `git checkout develop`
-   2. `git pull` -- make sure your local develop is up to date with the origin.
+   1. `git checkout main`
+      * This little guy does not have a develop branch.
+   2. `git pull` -- make sure your local main is up to date with the origin.
    3. `git checkout -b release/vX.Y.Z` -- where X.Y.Z is the semantic version number of your release.
    3. `nvm use`
    3. `npm ci`
