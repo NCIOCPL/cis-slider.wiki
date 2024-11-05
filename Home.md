@@ -8,10 +8,12 @@
    3. `npm ci`
    4. `npm version --git-tag-version=false X.Y.Z` -- note there is no `v` in the version number
    5. `git commit -am "Bumping package for vX.Y.Z"`
-   6. `git push`
-2. Some sort of test here...
-3. Merge to main.
-   1. ...
+   6. `git push origin release/vX.Y.Z`
+2. Maybe TODO: Do some testing here? However, the build & deployment to static does not actually go live. So release you need to test the production release, no matter if it got tested before. And if it has issues, then make ticket, fix and new version. (Which is kind of normal)
+3. Merge the release branch back to main
+   1. `git checkout main`
+   2. `git merge release/v1.0.1 --no-ff -m "Merging vX.Y.Z"`
+   3. `git push`
 4. Build the release zip to upload to netstorage.
    1. Make a fresh clone of the repo to a temporary location and change into that directory.
    2. `git checkout main`
